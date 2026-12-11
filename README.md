@@ -21,9 +21,10 @@ Hello there!
 <table align="center">
   <tr align="center">
     <td width="50%" valign="top">
-      <a href="https://codeberg.org/sanparra/smoothn">
-        <img src="https://placehold.co/1600x900"
-             alt="Project 1 preview" height="128px">
+      <a href="https://github.com/SanParraguez/smoothn">
+        <img src="https://raw.githubusercontent.com/SanParraguez/smoothn/refs/heads/main/img/example_smoothn.png"
+             alt="SMOOTHN preview"
+             style="max-width: 100%; max-height: 256px; width: auto; height: auto;">
       </a>
       <a href="https://codeberg.org/sanparra/smoothn">
         <h3>smoothn</h3>
@@ -32,9 +33,10 @@ Hello there!
       <sub>Scientific software · Python</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://codeberg.org/sanparra/mad-adventure">
+      <a href="https://github.com/SanParraguez/mad-adventure">
         <img src="https://placehold.co/1600x900"
-             alt="Project 1 preview" height="128px">
+             alt="Project 1 preview"
+             style="max-width: 100%; max-height: 256px; width: auto; height: auto;">
       </a>
       <a href="https://codeberg.org/sanparra/mad-adventure">
         <h3>mad-adventure</h3>
